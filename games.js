@@ -1,0 +1,45 @@
+// Everything the shop and the boxes say. To put a game on sale, paste its itch.io page into `buy`,
+// for example "https://yourname.itch.io/small-mercies". An empty `buy` shows "Not on sale yet".
+const PRICE = "$5";
+const GAMES = [
+  {
+    id: "lucky-9-deli", title: "Lucky 9 Deli", lines: ["Lucky 9", "Deli"], buy: "",
+    font: "Bungee", size: 148, ink: "#ffe9c9", glow: "0 0 34px #ff3b2f, 0 0 8px #ff3b2f", spine: "#b3201c", back: "#171a2c", accent: "#ff5a45",
+    art: "deli-cover.png", focus: "46% 50%", fade: "#0a0e1c", drop: 60,
+    tag: "You know the regulars. Some nights, something comes in wearing one of them.",
+    text: "You work the overnight shift at a corner deli in Brooklyn. You know the faces, the orders, how they talk. If something is off, tell them you're closed.",
+    points: ["Five nights and five endings", "Make the sandwiches, check the notebook, watch the cat", "Ten hidden subway tokens"],
+    shots: ["customer.jpg", "cat.jpg", "avenue.jpg"],
+    kind: "First-person horror", players: "1 player", runs: "Windows and Mac", warn: "Distorted faces, sudden sounds and flickering lights.",
+  },
+  {
+    id: "hold-hallow-street", title: "Hold Hallow Street", lines: ["Hold", "Hallow", "Street"], buy: "",
+    font: "Rubik Dirt", size: 150, ink: "#ffd23f", glow: "0 6px 0 #2a0b06", spine: "#d8a413", spineInk: "#26100a", back: "#2a0f0b", accent: "#ffd23f",
+    art: "hold-cover.png", focus: "56% 50%", fade: "#2b1312", drop: 210,
+    tag: "The block has turned. Your neighbours haven't.",
+    text: "One Brooklyn block, overrun. Grab whatever the deli has, hold the corner, and get the living out before sunrise. Try not to shoot them.",
+    points: ["Six chapters, from the deli door to the last bus out", "Eight weapons, including a seltzer siphon and a deli slicer", "Nine neighbours to save, and an ending that depends on them"],
+    shots: ["crowd.jpg", "blast.jpg", "landlord.jpg"],
+    kind: "First-person survival", players: "1 player", runs: "Windows and Mac", warn: "Zombies, blood, shooting, sudden sounds and flashing lights.",
+  },
+  {
+    id: "tow-row", title: "Tow Row", lines: ["Tow", "Row"], buy: "",
+    font: "Lilita One", size: 262, ink: "#ffffff", glow: "0 10px 0 #d8372f", spine: "#e4483d", back: "#0f5f86", accent: "#ffcf3a",
+    art: "tow-tall.png", focus: "50% 100%", fade: "#74b9de", drop: 130,
+    tag: "Hook it. Tow it. Ram whoever has more.",
+    text: "Four tugboats, one cove, not enough cargo. Tow crates home to your dock, and boost into anyone doing better than you.",
+    points: ["Two and a half minute rounds", "Play friends on the same network, or the computer", "One treasure chest at a time, and everyone wants it"],
+    shots: ["tow-wide.png", "join.png", "end.png"],
+    kind: "Boat brawl", players: "1 to 4 players", runs: "Mac with Apple Silicon", warn: "",
+  },
+  {
+    id: "small-mercies", title: "Small Mercies", lines: ["Small", "Mercies"], buy: "",
+    font: "Caprasimo", size: 190, ink: "#fff6e2", glow: "0 5px 26px #1d3a2399", spine: "#ee8f2b", spineInk: "#2b1a08", back: "#23472f", accent: "#ffb04d",
+    art: "sm-tall/river.png", focus: "50% 100%", fade: "#33525c", drop: 70,
+    tag: "The storm took the bridge. The valley has one drone.",
+    text: "Carry medicine, eggs and lanterns across a mountain valley, on a line that swings. Fly smoothly, watch the wind, and set it down softly.",
+    points: ["Six jobs, from a clear morning to a storm at 3 a.m.", "Free flight in any weather", "Keyboard, mouse or gamepad"],
+    shots: ["sm-wide/river.png", "sm-wide/dusk.png", "sm-wide/storm.png"],
+    kind: "Flying and delivering", players: "1 player", runs: "Mac with Apple Silicon", warn: "",
+  },
+];
