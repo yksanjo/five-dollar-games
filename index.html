@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Five dollar games</title>
 <meta name="viewport" content="width=device-width">
-<meta name="description" content="Four small, original games. Two are free, and one payment of $5 unlocks everything.">
+<meta name="description" content="Six small, original games. Two are free, and one payment of $5 unlocks everything.">
 <meta property="og:title" content="Five dollar games"><meta property="og:description" content="Two free games. $5 unlocks everything.">
 <meta property="og:image" content="https://yksanjo.github.io/five-dollar-games/shots/share.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="fonts/fonts.css">
@@ -31,9 +31,9 @@ a.go:hover{background:var(--wall)}span.go{background:#fff3;color:#fff}
 .t,.u{left:0;width:100%;height:var(--d);top:calc(50% - var(--d)/2)}.t{transform:rotateX(90deg) translateZ(calc(var(--h)/2))}.u{transform:rotateX(-90deg) translateZ(calc(var(--h)/2))}
 .f::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,#fff4,#fff0 30%)}.l::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0006,#0001)}
 /* The shelf */
-.shelf{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(26px,3vw,44px)}
+.shelf{position:relative;z-index:2;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:clamp(26px,3vw,44px)}
 .shelf a{perspective:1000px;display:grid;justify-items:center;position:relative}
-.shelf .box{--w:clamp(130px,19.5vw,256px)}
+.shelf .box{--w:clamp(100px,12.8vw,172px)}
 .shelf a:hover .box{--y:8deg;transform:translateY(-12px) rotateY(var(--y))}
 .shelf a::after{content:"";width:78%;height:12px;margin-top:-5px;border-radius:50%;background:#0004;filter:blur(5px)}
 .plank{height:26px;background:var(--shelf);box-shadow:0 14px 0 -2px #cfae62,0 30px 26px -8px #7a520066;margin-bottom:76px}
@@ -69,19 +69,19 @@ h2{font-weight:400;font-size:clamp(40px,5.6vw,76px);line-height:.98}
 .qs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 70px}.qs b{display:block;font-size:20px;margin-bottom:3px}
 footer{background:var(--ink);color:#f6ead0;padding-block:30px}footer .in{display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between}
 @media(max-width:860px){nav a:not(:first-child):not(:last-child){display:none}.top,.offer .in,.qs{grid-template-columns:minmax(0,1fr)}
- .shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.shelf .box{--w:min(36vw,230px)}.shelf a{padding-top:36px}.shelf a:nth-child(-n+2){border-bottom:20px solid var(--shelf)}.tag{bottom:-34px}.shelf a:nth-child(n+3) .tag{bottom:-44px}
+ .shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.shelf .box{--w:min(36vw,230px)}.shelf a{padding-top:36px}.shelf a:nth-child(-n+4){border-bottom:20px solid var(--shelf)}.tag{bottom:-34px}.shelf a:nth-child(n+5) .tag{bottom:-44px}
  .pic{width:100%;height:min(62vw,420px)}.veil,.game:nth-child(even) .veil{height:min(62vw,420px);inset:0 0 auto;background:linear-gradient(0deg,var(--c),transparent 45%)}
  .game .in{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:calc(min(62vw,420px) - 14px);gap:34px}.game:nth-child(even) .say{order:0}.show,.game:nth-child(even) .show{flex-direction:row;justify-content:space-between}.turn .box{--w:min(44vw,236px)}.turn{margin-left:14px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style></head><body>
 <nav class="band"><div class="in"><a href="#top">Five dollar games</a><a href="#lucky-9-deli">Games</a><a href="#tow-row">Free ones</a><a href="#questions">Questions</a><a href="#unlock">Unlock all, $5</a></div></nav>
-<header id="top"><div class="band"><div class="in"><div class="top"><h1>Two free games.<br>$5 unlocks everything.</h1><p>Four small, original games: a deli with the wrong customers, a street full of zombies, a tugboat brawl and a delivery drone.</p></div>
+<header id="top"><div class="band"><div class="in"><div class="top"><h1>Two free games.<br>$5 unlocks everything.</h1><p>Six small, original games: a deli with the wrong customers, a street full of zombies, a zoo to look after, a plane to land, a tugboat brawl and a delivery drone.</p></div>
 <div class="shelf" id="shelf"></div></div></div><div class="plank"></div></header>
 <main><div id="games"></div>
-<section class="offer band" id="unlock"><div class="in"><div><h2 class="h">$5 unlocks everything</h2><p>Pay once and all four games are yours. No subscription and nothing to buy inside.</p><div id="unlockbtn"></div></div><div class="list" id="list"></div></div></section>
+<section class="offer band" id="unlock"><div class="in"><div><h2 class="h">$5 unlocks everything</h2><p>Pay once and all six games are yours. No subscription and nothing to buy inside.</p><div id="unlockbtn"></div></div><div class="list" id="list"></div></div></section>
 <section class="ask band" id="questions"><div class="in"><h2 class="h">Good to know</h2><div class="qs">
 <p><b>What do I get?</b>Downloads for your computer, not physical boxes. The games need no account, and no internet once they're downloaded.</p>
-<p><b>Which computers do they run on?</b>Lucky 9 Deli and Hold Hallow Street run on Windows and Mac. Tow Row and Small Mercies need a Mac with Apple Silicon (M1 or later).</p>
+<p><b>Which computers do they run on?</b>Lucky 9 Deli and Hold Hallow Street run on Windows and Mac. Nettlewick, Long Final, Tow Row and Small Mercies need a Mac with Apple Silicon (M1 or later).</p>
 <p><b>Why does my computer warn me?</b>The games aren't registered with Apple or Microsoft. On a Mac, open the game once, then allow it in System Settings, under Privacy &amp; Security. On Windows, click More info, then Run anyway.</p>
 <p><b>How were they made?</b>In Blender and Rust. The code, art, sound and words were made with the help of generative AI.</p></div></div></section></main>
 <footer class="band"><div class="in"><span>Five dollar games</span><span>Payments and downloads are handled by itch.io.</span></div></footer>
@@ -95,7 +95,7 @@ const button=g=>g.free?(g.get?`<a class="go" href="${g.get}">Get it free</a>`:`<
 $('shelf').innerHTML=GAMES.map(g=>`<a href="#${g.id}" aria-label="${g.title}, ${cost(g)}">${box(g)}<span class="tag">${cost(g)}</span></a>`).join('');
 $('games').innerHTML=GAMES.map(g=>`<section class="game band" id="${g.id}" style="--c:${g.back}"><img class="pic" src="shots/${g.id}-1.jpg" alt="${g.scenes[0]}"><div class="veil"></div><div class="in">
 <div class="say"><h2 style="font-family:'${g.font}'">${g.title}</h2><p class="lead" style="color:${g.accent}">${g.tag}</p><p class="text">${g.text}</p><ul>${g.points.map(p=>`<li>${p}</li>`).join('')}</ul>
-<div class="buy"><span class="price">${cost(g)}</span>${button(g)}</div><p class="small">${g.free?'Yours to keep.':`${PRICE} once for all four games.`} ${g.players}. ${g.runs}.${g.warn?`<br>Contains: ${g.warn[0].toLowerCase()+g.warn.slice(1)}`:''}</p></div>
+<div class="buy"><span class="price">${cost(g)}</span>${button(g)}</div><p class="small">${g.free?'Yours to keep.':`${PRICE} once for all six games.`} ${g.players}. ${g.runs}.${g.warn?`<br>Contains: ${g.warn[0].toLowerCase()+g.warn.slice(1)}`:''}</p></div>
 <div class="show"><div class="thumbs">${g.scenes.map((t,n)=>`<button aria-pressed="${!n}" data-n="${n+1}" aria-label="Show picture: ${t}"><img src="shots/${g.id}-${n+1}-small.jpg" alt=""></button>`).join('')}</div>
 <button class="turn" aria-label="Turn the ${g.title} box over">${box(g,true)}<b>Turn it over</b></button></div></div></section>`).join('');
 $('unlockbtn').innerHTML=unlock;
