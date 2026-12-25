@@ -1,5 +1,5 @@
 // Everything the shop and the boxes say. One payment unlocks every game; the ones marked `free` cost nothing.
-// Paste itch.io addresses here, for example "https://yourname.itch.io/five-dollar-games".
+// Paste full itch.io page addresses here.
 // UNLOCK is the paid page with everything on it. Each free game has its own page in `get`.
 // While an address is empty the shop says so instead of showing a button.
 const UNLOCK = "";
@@ -75,4 +75,13 @@ const BROWSER = [
   { id: "clinton-street-records", title: "Clinton Street Records", url: "https://yksanjo1.itch.io/clinton-street-records", color: "#fff4e4", ink: "#1f46a3" },
   { id: "homegame-hat-shop", title: "Homegame Hat Shop", url: "https://yksanjo1.itch.io/homegame-hat-shop", color: "#c4242b", ink: "#ffffff" },
   { id: "pastrami-rush", title: "Pastrami Rush", url: "https://yksanjo1.itch.io/pastrami-rush", color: "#1d1710", ink: "#ffe2a0" },
+  { id: "royalty-router", title: "Royalty Router", url: "https://yksanjo1.itch.io/royalty-router", color: "#0d1712", ink: "#2ee59d" },
+  { id: "sync-sprint", title: "Sync Sprint", url: "https://yksanjo1.itch.io/sync-sprint", color: "#120d1c", ink: "#ff6ab3" },
+  { id: "tokyo-license-scout", title: "Tokyo License Scout", url: "https://yksanjo1.itch.io/tokyo-license-scout", color: "#14111f", ink: "#ff8a8a" },
+  { id: "label-tycoon", title: "Label Tycoon", url: "https://yksanjo1.itch.io/label-tycoon", color: "#12141a", ink: "#f0b429" },
+  { id: "deal-closer", title: "Deal Closer", url: "https://yksanjo1.itch.io/deal-closer", color: "#0f1220", ink: "#4cc2ff" },
+  { id: "rift-radio", title: "Rift Radio", url: "https://yksanjo1.itch.io/rift-radio", color: "#0c0b1e", ink: "#8ff5e0" },
+  { id: "tailchase", title: "Tailchase", url: "https://yksanjo1.itch.io/tailchase", color: "#1c4f7c", ink: "#ffb266" },
+  { id: "blender-bevy-playground", title: "Blender + Bevy Playground", url: "https://yksanjo1.itch.io/blender-bevy-playground", color: "#1a1f2e", ink: "#ffc83d" },
+  { id: "deadstock-hunter", title: "Deadstock Hunter", url: "https://yksanjo1.itch.io/deadstock-hunter", color: "#0e0e12", ink: "#f5c542" },
 ];
