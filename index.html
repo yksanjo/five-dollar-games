@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Five dollar games</title>
 <meta name="viewport" content="width=device-width">
-<meta name="description" content="Six small, original games. Two are free, and one payment of $5 unlocks everything.">
-<meta property="og:title" content="Five dollar games"><meta property="og:description" content="Two free games. $5 unlocks everything.">
+<meta name="description" content="Twelve small, original games. Six play free in your browser, and one payment of $5 unlocks the six downloads.">
+<meta property="og:title" content="Five dollar games"><meta property="og:description" content="Free games to play now. $5 unlocks everything.">
 <meta property="og:image" content="https://yksanjo.github.io/five-dollar-games/shots/share.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
@@ -72,18 +72,26 @@ footer{background:var(--ink);color:#f6ead0;padding-block:30px}footer .in{display
  .shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.shelf .box{--w:min(36vw,230px)}.shelf a{padding-top:36px}.shelf a:nth-child(-n+4){border-bottom:20px solid var(--shelf)}.tag{bottom:-34px}.shelf a:nth-child(n+5) .tag{bottom:-44px}
  .pic{width:100%;height:min(62vw,420px)}.veil,.game:nth-child(even) .veil{height:min(62vw,420px);inset:0 0 auto;background:linear-gradient(0deg,var(--c),transparent 45%)}
  .game .in{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:calc(min(62vw,420px) - 14px);gap:34px}.game:nth-child(even) .say{order:0}.show,.game:nth-child(even) .show{flex-direction:row;justify-content:space-between}.turn .box{--w:min(44vw,236px)}.turn{margin-left:14px}}
+/* Browser games: the same box, art below and title on top */
+.play{padding-bottom:8px}.play .h{font-size:clamp(34px,4.2vw,52px)}.play p{margin-top:8px;font-size:19px}
+.play .shelf{grid-template-columns:repeat(6,minmax(0,1fr))}.play .shelf a{text-decoration:none}.play .shelf .box{--w:clamp(120px,12.6vw,178px)}
+.play .f{container-type:inline-size;background-repeat:no-repeat;background-position:50% 100%;background-size:auto 62%}
+.play .f strong{display:flex;align-items:center;justify-content:center;height:38%;padding:0 6cqw;text-align:center;font:400 14.5cqw/1 "Lilita One",Impact,sans-serif}
+.play .tag{white-space:nowrap;font-size:17px}
+@media(max-width:860px){.play .shelf{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:64px}.play .shelf .box{--w:min(36vw,200px)}.play .shelf a:nth-child(n){border-bottom:0;padding-top:0}.play .shelf .tag{bottom:-42px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style></head><body>
-<nav class="band"><div class="in"><a href="#top">Five dollar games</a><a href="#lucky-9-deli">Games</a><a href="#tow-row">Free ones</a><a href="#questions">Questions</a><a href="#unlock">Unlock all, $5</a></div></nav>
-<header id="top"><div class="band"><div class="in"><div class="top"><h1>Two free games.<br>$5 unlocks everything.</h1><p>Six small, original games: a deli with the wrong customers, a street full of zombies, a zoo to look after, a plane to land, a tugboat brawl and a delivery drone.</p></div>
+<nav class="band"><div class="in"><a href="#top">Five dollar games</a><a href="#play">Games</a><a href="#tow-row">Free ones</a><a href="#questions">Questions</a><a href="#unlock">Unlock all, $5</a></div></nav>
+<header id="top"><div class="band"><div class="in"><div class="top"><h1>Free games to play.<br>$5 unlocks everything.</h1><p>Twelve small, original games: six to play free in your browser, and six for your computer, with a deli, zombies, a zoo, a small plane, tugboats and a delivery drone.</p></div>
 <div class="shelf" id="shelf"></div></div></div><div class="plank"></div></header>
-<main><div id="games"></div>
-<section class="offer band" id="unlock"><div class="in"><div><h2 class="h">$5 unlocks everything</h2><p>Pay once and all six games are yours. No subscription and nothing to buy inside.</p><div id="unlockbtn"></div></div><div class="list" id="list"></div></div></section>
+<main><section class="play band" id="play"><div class="in"><h2 class="h">Free, in your browser</h2><p>Pick a box. Each one plays on itch.io, with nothing to download.</p><div class="shelf" id="browser"></div></div></section><div class="plank"></div>
+<div id="games"></div>
+<section class="offer band" id="unlock"><div class="in"><div><h2 class="h">$5 unlocks everything</h2><p>Pay once and all six downloads are yours. No subscription and nothing to buy inside.</p><div id="unlockbtn"></div></div><div class="list" id="list"></div></div></section>
 <section class="ask band" id="questions"><div class="in"><h2 class="h">Good to know</h2><div class="qs">
-<p><b>What do I get?</b>Downloads for your computer, not physical boxes. The games need no account, and no internet once they're downloaded.</p>
-<p><b>Which computers do they run on?</b>Lucky 9 Deli and Hold Hallow Street run on Windows and Mac. Nettlewick, Long Final, Tow Row and Small Mercies need a Mac with Apple Silicon (M1 or later).</p>
-<p><b>Why does my computer warn me?</b>The games aren't registered with Apple or Microsoft. On a Mac, open the game once, then allow it in System Settings, under Privacy &amp; Security. On Windows, click More info, then Run anyway.</p>
-<p><b>How were they made?</b>In Blender and Rust. The code, art, sound and words were made with the help of generative AI.</p></div></div></section></main>
+<p><b>What do I get?</b>Six games play free in your browser on itch.io. The other six are downloads for your computer, not physical boxes. The downloads need no account, and no internet once you have them.</p>
+<p><b>Which computers do they run on?</b>The browser games run in your web browser. For the downloads, Lucky 9 Deli and Hold Hallow Street run on Windows and Mac. Nettlewick, Long Final, Tow Row and Small Mercies need a Mac with Apple Silicon (M1 or later).</p>
+<p><b>Why does my computer warn me?</b>The downloaded games aren't registered with Apple or Microsoft. On a Mac, open the game once, then allow it in System Settings, under Privacy &amp; Security. On Windows, click More info, then Run anyway.</p>
+<p><b>How were they made?</b>The code and art in all twelve were made with the help of generative AI, and so were the sound and words in the six downloads. The downloads were built in Blender and Rust.</p></div></div></section></main>
 <footer class="band"><div class="in"><span>Five dollar games</span><span>Payments and downloads are handled by itch.io.</span></div></footer>
 <script src="games.js"></script><script>
 {
@@ -95,9 +103,10 @@ const button=g=>g.free?(g.get?`<a class="go" href="${g.get}">Get it free</a>`:`<
 $('shelf').innerHTML=GAMES.map(g=>`<a href="#${g.id}" aria-label="${g.title}, ${cost(g)}">${box(g)}<span class="tag">${cost(g)}</span></a>`).join('');
 $('games').innerHTML=GAMES.map(g=>`<section class="game band" id="${g.id}" style="--c:${g.back}"><img class="pic" src="shots/${g.id}-1.jpg" alt="${g.scenes[0]}"><div class="veil"></div><div class="in">
 <div class="say"><h2 style="font-family:'${g.font}'">${g.title}</h2><p class="lead" style="color:${g.accent}">${g.tag}</p><p class="text">${g.text}</p><ul>${g.points.map(p=>`<li>${p}</li>`).join('')}</ul>
-<div class="buy"><span class="price">${cost(g)}</span>${button(g)}</div><p class="small">${g.free?'Yours to keep.':`${PRICE} once for all six games.`} ${g.players}. ${g.runs}.${g.warn?`<br>Contains: ${g.warn[0].toLowerCase()+g.warn.slice(1)}`:''}</p></div>
+<div class="buy"><span class="price">${cost(g)}</span>${button(g)}</div><p class="small">${g.free?'Yours to keep.':`${PRICE} once for all six downloads.`} ${g.players}. ${g.runs}.${g.warn?`<br>Contains: ${g.warn[0].toLowerCase()+g.warn.slice(1)}`:''}</p></div>
 <div class="show"><div class="thumbs">${g.scenes.map((t,n)=>`<button aria-pressed="${!n}" data-n="${n+1}" aria-label="Show picture: ${t}"><img src="shots/${g.id}-${n+1}-small.jpg" alt=""></button>`).join('')}</div>
 <button class="turn" aria-label="Turn the ${g.title} box over">${box(g,true)}<b>Turn it over</b></button></div></div></section>`).join('');
+$('browser').innerHTML=BROWSER.map(g=>`<a href="${g.url}" aria-label="Play ${g.title} on itch.io"><div class="box"><i class="f" style="background-color:${g.color};background-image:url(boxes/${g.id}-art.jpg);color:${g.ink}"><strong>${g.title}</strong></i><i class="l" style="background:${g.color}"></i>${['r','t','u'].map(c=>`<i class="${c}" style="background:${g.color}"></i>`).join('')}</div><span class="tag">Play</span></a>`).join('');
 $('unlockbtn').innerHTML=unlock;
 $('list').innerHTML=GAMES.map(g=>`<a href="#${g.id}"><img src="boxes/${g.id}-front.jpg" alt=""><h3 style="font-family:'${g.font}'">${g.title}</h3><span>${g.runs}</span><em>${g.free?'Also free':'Included'}</em></a>`).join('');
 for(const s of document.querySelectorAll('.game')){

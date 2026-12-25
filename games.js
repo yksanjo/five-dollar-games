@@ -66,3 +66,13 @@ const GAMES = [
     kind: "Flying and delivering", players: "1 player", runs: "Mac with Apple Silicon", warn: "",
   },
 ];
+
+// Browser games, one box each. `url` is the game's itch.io page. The box art is boxes/<id>-art.jpg.
+const BROWSER = [
+  { id: "frostline", title: "Frostline", url: "https://yksanjo1.itch.io/frostline", color: "#1d3346", ink: "#eaf4ff" },
+  { id: "night-train-to-tokushima", title: "Night Train to Tokushima", url: "https://yksanjo1.itch.io/night-train-to-tokushima", color: "#3a1c14", ink: "#f4e9d6" },
+  { id: "east-village-roof", title: "East Village Roof", url: "https://yksanjo1.itch.io/east-village-roof", color: "#3b2a55", ink: "#fff3e4" },
+  { id: "clinton-street-records", title: "Clinton Street Records", url: "https://yksanjo1.itch.io/clinton-street-records", color: "#fff4e4", ink: "#1f46a3" },
+  { id: "homegame-hat-shop", title: "Homegame Hat Shop", url: "https://yksanjo1.itch.io/homegame-hat-shop", color: "#c4242b", ink: "#ffffff" },
+  { id: "pastrami-rush", title: "Pastrami Rush", url: "https://yksanjo1.itch.io/pastrami-rush", color: "#1d1710", ink: "#ffe2a0" },
+];
