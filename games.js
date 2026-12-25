@@ -85,4 +85,7 @@ const BROWSER = [
   { id: "blender-bevy-playground", title: "Blender + Bevy Playground", url: "https://yksanjo1.itch.io/blender-bevy-playground", color: "#1a1f2e", ink: "#ffc83d" },
   { id: "deadstock-hunter", title: "Deadstock Hunter", url: "https://yksanjo1.itch.io/deadstock-hunter", color: "#0e0e12", ink: "#f5c542" },
   { id: "skyhook", title: "Skyhook", url: "https://yksanjo1.itch.io/skyhook", color: "#231338", ink: "#4ff0d8" },
+  { id: "lantern-river", title: "Lantern River", url: "https://yksanjo1.itch.io/lantern-river", color: "#26305c", ink: "#ffe9a8" },
+  { id: "side-b", title: "Side B", url: "https://yksanjo1.itch.io/side-b", color: "#2a1a22", ink: "#ffd27a" },
+  { id: "four-little-worlds", title: "Four Little Worlds", url: "https://yksanjo1.itch.io/four-little-worlds", color: "#1f6f6b", ink: "#fff6e4" },
 ];
