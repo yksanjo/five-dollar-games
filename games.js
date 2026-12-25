@@ -6,7 +6,7 @@ const UNLOCK = "";
 const PRICE = "$5";
 const GAMES = [
   {
-    id: "lucky-9-deli", title: "Lucky 9 Deli", lines: ["Lucky 9", "Deli"],
+    id: "lucky-9-deli", scenes: ["The deli lit up at night", "A customer at the counter", "The deli cat"], title: "Lucky 9 Deli", lines: ["Lucky 9", "Deli"],
     font: "Bungee", size: 148, ink: "#ffe9c9", glow: "0 0 34px #ff3b2f, 0 0 8px #ff3b2f", spine: "#b3201c", back: "#171a2c", accent: "#ff5a45",
     art: "deli-cover.png", focus: "46% 50%", fade: "#0a0e1c", drop: 60,
     tag: "You know the regulars. Some nights, something comes in wearing one of them.",
@@ -16,7 +16,7 @@ const GAMES = [
     kind: "First-person horror", players: "1 player", runs: "Windows and Mac", warn: "Distorted faces, sudden sounds and flickering lights.",
   },
   {
-    id: "hold-hallow-street", title: "Hold Hallow Street", lines: ["Hold", "Hallow", "Street"],
+    id: "hold-hallow-street", scenes: ["The dead on 9th Avenue", "A crowd closing in", "A blast on the avenue"], title: "Hold Hallow Street", lines: ["Hold", "Hallow", "Street"],
     font: "Rubik Dirt", size: 150, ink: "#ffd23f", glow: "0 6px 0 #2a0b06", spine: "#d8a413", spineInk: "#26100a", back: "#2a0f0b", accent: "#ffd23f",
     art: "hold-cover.png", focus: "56% 50%", fade: "#2b1312", drop: 210,
     tag: "The block has turned. Your neighbours haven't.",
@@ -26,7 +26,7 @@ const GAMES = [
     kind: "First-person survival", players: "1 player", runs: "Windows and Mac", warn: "Zombies, blood, shooting, sudden sounds and flashing lights.",
   },
   {
-    id: "tow-row", title: "Tow Row", lines: ["Tow", "Row"], free: true, get: "",
+    id: "tow-row", scenes: ["Three tugboats towing cargo", "A tow in the cove", "The end of a round"], title: "Tow Row", lines: ["Tow", "Row"], free: true, get: "",
     font: "Lilita One", size: 262, ink: "#ffffff", glow: "0 10px 0 #d8372f", spine: "#e4483d", back: "#0f5f86", accent: "#ffcf3a",
     art: "tow-tall.png", focus: "50% 100%", fade: "#74b9de", drop: 130,
     tag: "Hook it. Tow it. Ram whoever has more.",
@@ -36,7 +36,7 @@ const GAMES = [
     kind: "Boat brawl", players: "1 to 4 players", runs: "Mac with Apple Silicon", warn: "",
   },
   {
-    id: "small-mercies", title: "Small Mercies", lines: ["Small", "Mercies"], free: true, get: "",
+    id: "small-mercies", scenes: ["Medicine by the windmill", "A lantern run at dusk", "The storm at 3 a.m."], title: "Small Mercies", lines: ["Small", "Mercies"], free: true, get: "",
     font: "Caprasimo", size: 190, ink: "#fff6e2", glow: "0 5px 26px #1d3a2399", spine: "#ee8f2b", spineInk: "#2b1a08", back: "#23472f", accent: "#ffb04d",
     art: "sm-tall/river.png", focus: "50% 100%", fade: "#33525c", drop: 70,
     tag: "The storm took the bridge. The valley has one drone.",

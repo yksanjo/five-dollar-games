@@ -2,86 +2,114 @@
 <html lang="en"><head><meta charset="utf-8"><title>Five dollar games</title>
 <meta name="viewport" content="width=device-width">
 <meta name="description" content="Four small, original games. Two are free, and one payment of $5 unlocks everything.">
+<meta property="og:title" content="Five dollar games"><meta property="og:description" content="Two free games. $5 unlocks everything.">
+<meta property="og:image" content="https://yksanjo.github.io/five-dollar-games/shots/share.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
-:root{color-scheme:light;--wall:#f4b92f;--ink:#1d1710;--shelf:#fff8e6;--tag:#d6301f}
+:root{color-scheme:light;--wall:#f4b92f;--ink:#1d1710;--shelf:#fff8e6;--red:#d6301f}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--wall);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
-h1,h2,p,ul{margin:0}button,a{font:inherit;color:inherit}
-:focus-visible{outline:3px solid var(--ink);outline-offset:4px;border-radius:4px}
+h1,h2,h3,p,ul{margin:0}button,a{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:4px}
 .band{padding-inline:max(5vw,16px)}.in{max-width:1240px;margin:auto}
-header{padding-top:clamp(28px,4vw,52px)}
-h1{font:400 clamp(34px,5vw,52px)/1.05 "Lilita One",Impact,sans-serif}
-header p{margin-top:8px;font-size:19px;max-width:none}
+nav{position:sticky;top:0;z-index:9;background:var(--wall)}
+nav .in{display:flex;align-items:center;gap:6px 26px;min-height:64px}
+nav a{text-decoration:none;font-weight:700;padding:10px 0}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+nav a:first-child{font:400 25px/1 "Lilita One",Impact,sans-serif;margin-right:auto}
+nav a:last-child{background:var(--ink);color:#fff;padding:9px 18px;border-radius:9px}
+h1,.h{font:400 clamp(38px,5.6vw,72px)/1 "Lilita One",Impact,sans-serif;text-wrap:balance}
+.top{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:18px 50px;align-items:end;padding-top:clamp(20px,3vw,44px)}
+.top p{font-size:20px;line-height:1.45}
+.go{display:inline-flex;align-items:center;min-height:56px;padding:0 28px;border-radius:10px;background:#fff;color:var(--ink);font-weight:800;font-size:19px;text-decoration:none}
+a.go:hover{background:var(--wall)}span.go{background:#fff3;color:#fff}
 /* A box: six faces, sized from --w. */
-.box{--d:calc(var(--w)/6);--h:calc(var(--w)*4/3);width:var(--w);height:var(--h);position:relative;transform-style:preserve-3d;transform:rotateX(var(--x,0deg)) rotateY(var(--y,28deg));transition:transform .45s cubic-bezier(.2,.8,.3,1)}
+.box{--d:calc(var(--w)/6);--h:calc(var(--w)*4/3);width:var(--w);height:var(--h);position:relative;transform-style:preserve-3d;transform:rotateX(var(--x,0deg)) rotateY(var(--y,26deg));transition:transform .5s cubic-bezier(.2,.8,.3,1)}
 .box i{position:absolute;display:block;background-size:100% 100%;backface-visibility:hidden}
 .f,.b{inset:0}.f{transform:translateZ(calc(var(--d)/2))}.b{transform:rotateY(180deg) translateZ(calc(var(--d)/2))}
 .l,.r{top:0;width:var(--d);height:100%;left:calc(50% - var(--d)/2)}.l{transform:rotateY(-90deg) translateZ(calc(var(--w)/2))}.r{transform:rotateY(90deg) translateZ(calc(var(--w)/2))}
 .t,.u{left:0;width:100%;height:var(--d);top:calc(50% - var(--d)/2)}.t{transform:rotateX(90deg) translateZ(calc(var(--h)/2))}.u{transform:rotateX(-90deg) translateZ(calc(var(--h)/2))}
 .f::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,#fff4,#fff0 30%)}.l::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0006,#0001)}
 /* The shelf */
-.shelf{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(30px,4vw,54px);padding-inline:1%}
-.shelf button{perspective:900px;background:none;border:0;padding:0 0 0;cursor:pointer;display:grid;justify-items:center;position:relative}
-.shelf .box{--w:clamp(120px,17vw,212px)}
-.shelf button:hover .box,.shelf button[aria-pressed=true] .box{--y:12deg;transform:translateY(-10px) rotateY(var(--y))}
-.shelf button::after{content:"";width:78%;height:12px;margin-top:-5px;border-radius:50%;background:#0004;filter:blur(5px)}
-.plank{position:relative;z-index:1;height:24px;background:var(--shelf);box-shadow:0 14px 0 -2px #cfae62,0 30px 26px -8px #7a520066;margin-inline:calc(-1*max(5vw,16px))}
-.tag{position:absolute;z-index:2;bottom:-46px;background:#fff;border:2px solid var(--ink);padding:3px 14px;font-weight:800;font-size:20px;color:var(--tag);transform:rotate(-1.5deg)}
-/* The counter */
-.counter{margin-top:64px;padding-block:clamp(34px,5vw,68px);background:var(--c,#23472f);color:#fff;transition:background .4s}
-.pair{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,6vw,90px);align-items:center}
-#big{perspective:1300px}.stage{display:grid;justify-items:center;gap:24px;touch-action:pan-y;cursor:grab;user-select:none}
-.stage:active{cursor:grabbing}.stage .box{--w:clamp(210px,28vw,352px)}.stage.drag .box{transition:none}
-.stage button{background:#fff2;border:0;border-radius:99px;min-height:44px;padding:0 20px;font-weight:600;cursor:pointer}
-.stage button:hover{background:#fff3}
-h2{font-weight:400;font-size:clamp(38px,5.4vw,66px);line-height:1}
-.lead{font-size:21px;font-weight:700;line-height:1.35;margin-top:16px}.text{margin-top:14px;max-width:60ch}
-.text+ul{margin-top:14px;padding-left:20px;font-weight:600}
-.buy{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;margin-top:26px}
-.note{margin-top:14px;max-width:52ch}
-.price{font:400 54px/1 "Lilita One",Impact,sans-serif}
-.go{display:inline-flex;align-items:center;min-height:56px;padding:0 30px;border-radius:10px;background:#fff;color:#1d1710;font-weight:800;font-size:20px;text-decoration:none}
-a.go:hover{background:var(--wall)}span.go{background:#fff3;color:#fff}
-dl{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;margin:26px 0 0;padding-top:18px;border-top:2px solid #fff5;font-size:16px}dt{opacity:.8}dd{margin:0;font-weight:600}
-footer{background:var(--ink);color:#f6ead0;padding-block:44px}footer .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}footer b{display:block;font-size:19px;margin-bottom:4px}
-@media(max-width:760px){.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.shelf{row-gap:0}.shelf .box{--w:min(34vw,190px)}.tag{bottom:-32px}
- .shelf button{padding-top:34px}.shelf button:nth-child(-n+2){border-bottom:18px solid var(--shelf)}.pair,footer .in{grid-template-columns:minmax(0,1fr)}.stage .box{--w:min(58vw,290px)}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.shelf{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(26px,3vw,44px)}
+.shelf a{perspective:1000px;display:grid;justify-items:center;position:relative}
+.shelf .box{--w:clamp(130px,19.5vw,256px)}
+.shelf a:hover .box{--y:8deg;transform:translateY(-12px) rotateY(var(--y))}
+.shelf a::after{content:"";width:78%;height:12px;margin-top:-5px;border-radius:50%;background:#0004;filter:blur(5px)}
+.plank{height:26px;background:var(--shelf);box-shadow:0 14px 0 -2px #cfae62,0 30px 26px -8px #7a520066;margin-bottom:76px}
+.tag{position:absolute;z-index:2;bottom:-48px;background:#fff;border:2px solid var(--ink);padding:3px 15px;font-weight:800;font-size:21px;color:var(--red);transform:rotate(-1.5deg)}
+/* One scene per game */
+.game{position:relative;color:#fff;background:var(--c);overflow:hidden}
+.pic{position:absolute;top:0;right:0;width:74%;height:100%;object-fit:cover}.game:nth-child(even) .pic{right:auto;left:0}
+.veil{position:absolute;inset:0;background:linear-gradient(90deg,var(--c) 27%,color-mix(in srgb,var(--c) 70%,transparent) 44%,transparent 62%),linear-gradient(0deg,color-mix(in srgb,var(--c) 85%,transparent),transparent 34%)}
+.game:nth-child(even) .veil{background:linear-gradient(270deg,var(--c) 27%,color-mix(in srgb,var(--c) 70%,transparent) 44%,transparent 62%),linear-gradient(0deg,color-mix(in srgb,var(--c) 85%,transparent),transparent 34%)}
+.game .in{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 70px;min-height:min(820px,max(640px,88vh));padding-block:clamp(40px,5vw,72px)}
+.say{align-self:center}.show{display:flex;align-items:flex-end;justify-content:flex-end;gap:28px}
+.game:nth-child(even) .say{order:2}.game:nth-child(even) .show{flex-direction:row-reverse}
+h2{font-weight:400;font-size:clamp(40px,5.6vw,76px);line-height:.98}
+.lead{font-size:22px;font-weight:700;line-height:1.35;margin-top:18px;text-wrap:balance}.text{margin-top:14px;max-width:56ch}
+.say ul{margin-top:14px;padding-left:20px;font-weight:600}
+.buy{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:26px}.price{font:400 54px/1 "Lilita One",Impact,sans-serif}
+.small{margin-top:16px;font-size:16px;max-width:56ch}
+.turn{perspective:1200px;background:none;border:0;padding:0;cursor:grab;display:grid;justify-items:center;gap:16px;touch-action:pan-y;user-select:none;color:#fff;font-weight:700}
+.turn .box{--w:clamp(160px,18vw,236px)}.turn.drag{cursor:grabbing}.turn.drag .box{transition:none}
+.turn b{background:#000a;border-radius:99px;padding:7px 16px;font-size:15px}
+.thumbs{display:grid;gap:10px;flex:0 1 132px}
+.thumbs button{padding:0;border:3px solid #fff6;border-radius:8px;overflow:hidden;cursor:pointer;background:none;aspect-ratio:16/10}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}.thumbs button[aria-pressed=true],.thumbs button:hover{border-color:#fff}
+/* The offer */
+.offer{background:var(--red);color:#fff;padding-block:clamp(48px,6vw,88px)}
+.offer .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px 80px;align-items:center}
+.offer .h{font-size:clamp(46px,6.4vw,84px)}.offer .in>div>p{margin:16px 0 26px;font-size:20px;line-height:1.45;max-width:36ch}
+.list a{display:grid;grid-template-columns:62px minmax(0,1fr) auto;gap:4px 20px;align-items:center;padding:12px 0;border-top:2px solid #fff6;text-decoration:none}
+.list a:last-child{border-bottom:2px solid #fff6}.list img{width:62px;display:block;grid-row:span 2}
+.list h3{font-weight:400;font-size:26px;line-height:1.1;align-self:end}.list a:hover h3{text-decoration:underline;text-underline-offset:4px}
+.list span{align-self:start}.list em{font-style:normal;font-weight:800;font-size:20px;grid-row:1/3;grid-column:3}
+.ask{padding-block:clamp(44px,5vw,76px)}.ask .h{font-size:clamp(34px,4.2vw,52px);margin-bottom:26px}
+.qs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 70px}.qs b{display:block;font-size:20px;margin-bottom:3px}
+footer{background:var(--ink);color:#f6ead0;padding-block:30px}footer .in{display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between}
+@media(max-width:860px){nav a:not(:first-child):not(:last-child){display:none}.top,.offer .in,.qs{grid-template-columns:minmax(0,1fr)}
+ .shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.shelf .box{--w:min(36vw,230px)}.shelf a{padding-top:36px}.shelf a:nth-child(-n+2){border-bottom:20px solid var(--shelf)}.tag{bottom:-34px}.shelf a:nth-child(n+3) .tag{bottom:-44px}
+ .pic{width:100%;height:min(62vw,420px)}.veil,.game:nth-child(even) .veil{height:min(62vw,420px);inset:0 0 auto;background:linear-gradient(0deg,var(--c),transparent 45%)}
+ .game .in{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:calc(min(62vw,420px) - 14px);gap:34px}.game:nth-child(even) .say{order:0}.show,.game:nth-child(even) .show{flex-direction:row;justify-content:space-between}.turn .box{--w:min(44vw,236px)}.turn{margin-left:14px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style></head><body>
-<header class="band"><div class="in"><h1>Five dollar games</h1><p>Two are free. One payment of $5 unlocks everything. Pick a box off the shelf and turn it over.</p>
-<div class="shelf" id="shelf"></div></div></header>
-<div class="band"><div class="plank"></div></div>
-<main class="counter band" id="counter"><div class="in pair">
-<div class="stage" id="stage"><div id="big"></div><button id="flip">Turn it over</button></div><div id="about" aria-live="polite"></div></div></main>
-<footer class="band"><div class="in">
-<p><b>What you get</b>A download, not a physical box. No account needed, and no internet once it is downloaded.</p>
-<p><b>First time opening one</b>Your computer may warn you, because these games aren't registered with Apple or Microsoft. On a Mac, open it once, then allow it in System Settings, under Privacy &amp; Security.</p>
-<p><b>How they're made</b>Built in Blender and Rust. The code, art, sound and words were made with the help of generative AI.</p></div></footer>
+<nav class="band"><div class="in"><a href="#top">Five dollar games</a><a href="#lucky-9-deli">Games</a><a href="#tow-row">Free ones</a><a href="#questions">Questions</a><a href="#unlock">Unlock all, $5</a></div></nav>
+<header id="top"><div class="band"><div class="in"><div class="top"><h1>Two free games.<br>$5 unlocks everything.</h1><p>Four small, original games: a deli with the wrong customers, a street full of zombies, a tugboat brawl and a delivery drone.</p></div>
+<div class="shelf" id="shelf"></div></div></div><div class="plank"></div></header>
+<main><div id="games"></div>
+<section class="offer band" id="unlock"><div class="in"><div><h2 class="h">$5 unlocks everything</h2><p>Pay once and all four games are yours. No subscription and nothing to buy inside.</p><div id="unlockbtn"></div></div><div class="list" id="list"></div></div></section>
+<section class="ask band" id="questions"><div class="in"><h2 class="h">Good to know</h2><div class="qs">
+<p><b>What do I get?</b>Downloads for your computer, not physical boxes. The games need no account, and no internet once they're downloaded.</p>
+<p><b>Which computers do they run on?</b>Lucky 9 Deli and Hold Hallow Street run on Windows and Mac. Tow Row and Small Mercies need a Mac with Apple Silicon (M1 or later).</p>
+<p><b>Why does my computer warn me?</b>The games aren't registered with Apple or Microsoft. On a Mac, open the game once, then allow it in System Settings, under Privacy &amp; Security. On Windows, click More info, then Run anyway.</p>
+<p><b>How were they made?</b>In Blender and Rust. The code, art, sound and words were made with the help of generative AI.</p></div></div></section></main>
+<footer class="band"><div class="in"><span>Five dollar games</span><span>Payments and downloads are handled by itch.io.</span></div></footer>
 <script src="games.js"></script><script>
 {
-const $=id=>document.getElementById(id), face=(g,s)=>`background-image:url(boxes/${g.id}-${s}.jpg)`;
+const $=id=>document.getElementById(id), face=(g,s)=>`background-image:url(boxes/${g.id}-${s}.jpg)`, cost=g=>g.free?'Free':PRICE;
 // The spine art is on the left of the front, as on a real box.
-const box=g=>`<div class="box"><i class="f" style="${face(g,'front')}"></i><i class="b" style="${face(g,'back')}"></i><i class="l" style="${face(g,'spine')}"></i><i class="r" style="background:${g.spine}"></i><i class="t" style="background:${g.spine}"></i><i class="u" style="background:${g.spine}"></i></div>`;
-const cost=g=>g.free?'Free':PRICE, paid=GAMES.filter(g=>!g.free).map(g=>g.title).join(' and ');
-let y=28,x=0;
-const turn=()=>{const b=$('big').firstChild;b.style.setProperty('--y',y+'deg');b.style.setProperty('--x',x+'deg');$('flip').textContent=Math.cos(y*Math.PI/180)<0?'See the front':'Turn it over'};
-const pick=(g,scroll)=>{
-  [...$('shelf').children].forEach((b,i)=>b.setAttribute('aria-pressed',GAMES[i]===g));
-  $('counter').style.setProperty('--c',g.back);$('big').innerHTML=box(g);y=28;x=0;turn();
-  const buy=g.free?(g.get?`<a class="go" href="${g.get}">Get it free</a>`:`<span class="go">Coming soon</span>`):(UNLOCK?`<a class="go" href="${UNLOCK}/purchase">Unlock everything</a>`:`<span class="go">Not on sale yet</span>`);
-  const note=g.free?`Free to download and keep. ${PRICE} unlocks the other two.`:`One payment, not a subscription. You get ${paid}, plus the two free games.`;
-  $('about').innerHTML=`<h2 style="font-family:'${g.font}'">${g.title}</h2><p class="lead" style="color:${g.accent}">${g.tag}</p><p class="text">${g.text}</p><ul>${g.points.map(p=>`<li>${p}</li>`).join('')}</ul>
-  <div class="buy"><span class="price">${cost(g)}</span>${buy}</div><p class="note">${note}</p><dl><dt>Kind</dt><dd>${g.kind}, ${g.players}</dd><dt>Runs on</dt><dd>${g.runs}</dd>${g.warn?`<dt>Contains</dt><dd>${g.warn}</dd>`:''}</dl>`;
-  if(scroll){history.replaceState(null,'','#'+g.id);$('counter').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
-};
-$('shelf').innerHTML=GAMES.map(g=>`<button aria-label="${g.title}, ${cost(g)}">${box(g)}<span class="tag">${cost(g)}</span></button>`).join('');
-[...$('shelf').children].forEach((b,i)=>b.onclick=()=>pick(GAMES[i],true));
-$('flip').onclick=()=>{y=Math.cos(y*Math.PI/180)<0?28:208;x=0;turn()};
-const s=$('stage');let from=null;
-s.onpointerdown=e=>{if(e.target.id!=='flip'){from=[e.clientX,e.clientY,y,x];s.setPointerCapture(e.pointerId);s.classList.add('drag')}};
-s.onpointermove=e=>{if(from){y=from[2]+(e.clientX-from[0])*.55;x=Math.max(-25,Math.min(25,from[3]-(e.clientY-from[1])*.25));turn()}};
-s.onpointerup=s.onpointercancel=()=>{from=null;s.classList.remove('drag')};
-pick(GAMES.find(g=>'#'+g.id===location.hash)||GAMES[3]);
+const box=(g,back)=>`<div class="box"><i class="f" style="${face(g,'front')}"></i>${back?`<i class="b" style="${face(g,'back')}"></i>`:''}<i class="l" style="${face(g,'spine')}"></i>${['r','t','u'].map(c=>`<i class="${c}" style="background:${g.spine}"></i>`).join('')}</div>`;
+const unlock=UNLOCK?`<a class="go" href="${UNLOCK}/purchase">Unlock everything</a>`:`<span class="go">Not on sale yet</span>`;
+const button=g=>g.free?(g.get?`<a class="go" href="${g.get}">Get it free</a>`:`<span class="go">Coming soon</span>`):unlock;
+$('shelf').innerHTML=GAMES.map(g=>`<a href="#${g.id}" aria-label="${g.title}, ${cost(g)}">${box(g)}<span class="tag">${cost(g)}</span></a>`).join('');
+$('games').innerHTML=GAMES.map(g=>`<section class="game band" id="${g.id}" style="--c:${g.back}"><img class="pic" src="shots/${g.id}-1.jpg" alt="${g.scenes[0]}"><div class="veil"></div><div class="in">
+<div class="say"><h2 style="font-family:'${g.font}'">${g.title}</h2><p class="lead" style="color:${g.accent}">${g.tag}</p><p class="text">${g.text}</p><ul>${g.points.map(p=>`<li>${p}</li>`).join('')}</ul>
+<div class="buy"><span class="price">${cost(g)}</span>${button(g)}</div><p class="small">${g.free?'Yours to keep.':`${PRICE} once for all four games.`} ${g.players}. ${g.runs}.${g.warn?`<br>Contains: ${g.warn[0].toLowerCase()+g.warn.slice(1)}`:''}</p></div>
+<div class="show"><div class="thumbs">${g.scenes.map((t,n)=>`<button aria-pressed="${!n}" data-n="${n+1}" aria-label="Show picture: ${t}"><img src="shots/${g.id}-${n+1}-small.jpg" alt=""></button>`).join('')}</div>
+<button class="turn" aria-label="Turn the ${g.title} box over">${box(g,true)}<b>Turn it over</b></button></div></div></section>`).join('');
+$('unlockbtn').innerHTML=unlock;
+$('list').innerHTML=GAMES.map(g=>`<a href="#${g.id}"><img src="boxes/${g.id}-front.jpg" alt=""><h3 style="font-family:'${g.font}'">${g.title}</h3><span>${g.runs}</span><em>${g.free?'Also free':'Included'}</em></a>`).join('');
+for(const s of document.querySelectorAll('.game')){
+  const pic=s.querySelector('.pic'),all=[...s.querySelectorAll('.thumbs button')],g=GAMES.find(g=>g.id===s.id);
+  all.forEach((b,n)=>b.onclick=()=>{pic.src=`shots/${g.id}-${n+1}.jpg`;pic.alt=g.scenes[n];all.forEach(o=>o.setAttribute('aria-pressed',o===b));if(pic.getBoundingClientRect().bottom<120)s.scrollIntoView()});
+  const t=s.querySelector('.turn'),b=t.querySelector('.box');let y=26,x=0,from=null,moved=false;
+  const set=()=>{b.style.setProperty('--y',y+'deg');b.style.setProperty('--x',x+'deg');t.lastElementChild.textContent=Math.cos(y*Math.PI/180)<0?'See the front':'Turn it over'};
+  t.onpointerdown=e=>{from=[e.clientX,e.clientY,y,x];moved=false;t.setPointerCapture(e.pointerId)};
+  t.onpointermove=e=>{if(!from)return;const dx=e.clientX-from[0],dy=e.clientY-from[1];if(Math.abs(dx)+Math.abs(dy)>5){moved=true;t.classList.add('drag')}if(moved){y=from[2]+dx*.55;x=Math.max(-25,Math.min(25,from[3]-dy*.25));set()}};
+  t.onpointerup=t.onpointercancel=()=>{from=null;t.classList.remove('drag')};
+  t.onclick=()=>{if(moved){moved=false;return}y=Math.cos(y*Math.PI/180)<0?26:206;x=0;set()};
+}
+if(location.hash.length>1)$(location.hash.slice(1))?.scrollIntoView();
 }
 </script></body></html>
