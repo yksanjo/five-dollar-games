@@ -88,4 +88,7 @@ const BROWSER = [
   { id: "lantern-river", title: "Lantern River", url: "https://yksanjo1.itch.io/lantern-river", color: "#26305c", ink: "#ffe9a8" },
   { id: "side-b", title: "Side B", url: "https://yksanjo1.itch.io/side-b", color: "#2a1a22", ink: "#ffd27a" },
   { id: "four-little-worlds", title: "Four Little Worlds", url: "https://yksanjo1.itch.io/four-little-worlds", color: "#1f6f6b", ink: "#fff6e4" },
+  { id: "rolling-boil", title: "Rolling Boil", url: "https://yksanjo1.itch.io/rolling-boil", color: "#5a1a1a", ink: "#ffc46c" },
+  { id: "allen-street-range", title: "Allen Street Range", url: "https://yksanjo1.itch.io/allen-street-range", color: "#241a2e", ink: "#ffc46c" },
+  { id: "crumb-circuit", title: "Crumb Circuit", url: "https://yksanjo1.itch.io/crumb-circuit", color: "#2f6b78", ink: "#ffe9a8" },
 ];
