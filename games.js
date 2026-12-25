@@ -74,7 +74,7 @@ const BROWSER = [
   { id: "east-village-roof", title: "East Village Roof", url: "https://yksanjo1.itch.io/east-village-roof", color: "#3b2a55", ink: "#fff3e4" },
   { id: "clinton-street-records", title: "Clinton Street Records", url: "https://yksanjo1.itch.io/clinton-street-records", color: "#fff4e4", ink: "#1f46a3" },
   { id: "homegame-hat-shop", title: "Homegame Hat Shop", url: "https://yksanjo1.itch.io/homegame-hat-shop", color: "#c4242b", ink: "#ffffff" },
-  { id: "pastrami-rush", title: "Pastrami Rush", url: "https://yksanjo1.itch.io/pastrami-rush", color: "#1d1710", ink: "#ffe2a0" },
+  { id: "the-pastrami-cutter", title: "The Pastrami Cutter", url: "https://yksanjo1.itch.io/the-pastrami-cutter", color: "#1d1710", ink: "#ffe2a0" },
   { id: "royalty-router", title: "Royalty Router", url: "https://yksanjo1.itch.io/royalty-router", color: "#0d1712", ink: "#2ee59d" },
   { id: "sync-sprint", title: "Sync Sprint", url: "https://yksanjo1.itch.io/sync-sprint", color: "#120d1c", ink: "#ff6ab3" },
   { id: "tokyo-license-scout", title: "Tokyo License Scout", url: "https://yksanjo1.itch.io/tokyo-license-scout", color: "#14111f", ink: "#ff8a8a" },
