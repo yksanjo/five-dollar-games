@@ -1,9 +1,12 @@
-// Everything the shop and the boxes say. To put a game on sale, paste its itch.io page into `buy`,
-// for example "https://yourname.itch.io/small-mercies". An empty `buy` shows "Not on sale yet".
+// Everything the shop and the boxes say. One payment unlocks every game; the ones marked `free` cost nothing.
+// Paste itch.io addresses here, for example "https://yourname.itch.io/five-dollar-games".
+// UNLOCK is the paid page with everything on it. Each free game has its own page in `get`.
+// While an address is empty the shop says so instead of showing a button.
+const UNLOCK = "";
 const PRICE = "$5";
 const GAMES = [
   {
-    id: "lucky-9-deli", title: "Lucky 9 Deli", lines: ["Lucky 9", "Deli"], buy: "",
+    id: "lucky-9-deli", title: "Lucky 9 Deli", lines: ["Lucky 9", "Deli"],
     font: "Bungee", size: 148, ink: "#ffe9c9", glow: "0 0 34px #ff3b2f, 0 0 8px #ff3b2f", spine: "#b3201c", back: "#171a2c", accent: "#ff5a45",
     art: "deli-cover.png", focus: "46% 50%", fade: "#0a0e1c", drop: 60,
     tag: "You know the regulars. Some nights, something comes in wearing one of them.",
@@ -13,7 +16,7 @@ const GAMES = [
     kind: "First-person horror", players: "1 player", runs: "Windows and Mac", warn: "Distorted faces, sudden sounds and flickering lights.",
   },
   {
-    id: "hold-hallow-street", title: "Hold Hallow Street", lines: ["Hold", "Hallow", "Street"], buy: "",
+    id: "hold-hallow-street", title: "Hold Hallow Street", lines: ["Hold", "Hallow", "Street"],
     font: "Rubik Dirt", size: 150, ink: "#ffd23f", glow: "0 6px 0 #2a0b06", spine: "#d8a413", spineInk: "#26100a", back: "#2a0f0b", accent: "#ffd23f",
     art: "hold-cover.png", focus: "56% 50%", fade: "#2b1312", drop: 210,
     tag: "The block has turned. Your neighbours haven't.",
@@ -23,7 +26,7 @@ const GAMES = [
     kind: "First-person survival", players: "1 player", runs: "Windows and Mac", warn: "Zombies, blood, shooting, sudden sounds and flashing lights.",
   },
   {
-    id: "tow-row", title: "Tow Row", lines: ["Tow", "Row"], buy: "",
+    id: "tow-row", title: "Tow Row", lines: ["Tow", "Row"], free: true, get: "",
     font: "Lilita One", size: 262, ink: "#ffffff", glow: "0 10px 0 #d8372f", spine: "#e4483d", back: "#0f5f86", accent: "#ffcf3a",
     art: "tow-tall.png", focus: "50% 100%", fade: "#74b9de", drop: 130,
     tag: "Hook it. Tow it. Ram whoever has more.",
@@ -33,7 +36,7 @@ const GAMES = [
     kind: "Boat brawl", players: "1 to 4 players", runs: "Mac with Apple Silicon", warn: "",
   },
   {
-    id: "small-mercies", title: "Small Mercies", lines: ["Small", "Mercies"], buy: "",
+    id: "small-mercies", title: "Small Mercies", lines: ["Small", "Mercies"], free: true, get: "",
     font: "Caprasimo", size: 190, ink: "#fff6e2", glow: "0 5px 26px #1d3a2399", spine: "#ee8f2b", spineInk: "#2b1a08", back: "#23472f", accent: "#ffb04d",
     art: "sm-tall/river.png", focus: "50% 100%", fade: "#33525c", drop: 70,
     tag: "The storm took the bridge. The valley has one drone.",
