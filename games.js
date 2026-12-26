@@ -93,4 +93,5 @@ const BROWSER = [
   { id: "crumb-circuit", title: "Crumb Circuit", url: "https://yksanjo1.itch.io/crumb-circuit", color: "#2f6b78", ink: "#ffe9a8" },
   { id: "last-shift-at-saint-vesper", title: "Last Shift at Saint Vesper", url: "https://yksanjo1.itch.io/last-shift-at-saint-vesper", color: "#1a1210", ink: "#e8dcc0" },
   { id: "the-yellow-hours", title: "The Yellow Hours", url: "https://yksanjo1.itch.io/the-yellow-hours", color: "#4a3a08", ink: "#f0e2a0" },
+  { id: "please-stay", title: "Please Stay", url: "https://yksanjo1.itch.io/please-stay", color: "#1c0f08", ink: "#f0dfc0" },
 ];
