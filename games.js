@@ -94,4 +94,7 @@ const BROWSER = [
   { id: "last-shift-at-saint-vesper", title: "Last Shift at Saint Vesper", url: "https://yksanjo1.itch.io/last-shift-at-saint-vesper", color: "#1a1210", ink: "#e8dcc0" },
   { id: "the-yellow-hours", title: "The Yellow Hours", url: "https://yksanjo1.itch.io/the-yellow-hours", color: "#4a3a08", ink: "#f0e2a0" },
   { id: "please-stay", title: "Please Stay", url: "https://yksanjo1.itch.io/please-stay", color: "#1c0f08", ink: "#f0dfc0" },
+  { id: "one-breath", title: "One Breath", url: "https://yksanjo1.itch.io/one-breath", color: "#5b2830", ink: "#fff0dc" },
+  { id: "eye-to-eye", title: "Eye to Eye", url: "https://yksanjo1.itch.io/eye-to-eye", color: "#251a36", ink: "#fff0d2" },
+  { id: "until-empty", title: "Until Empty", url: "https://yksanjo1.itch.io/until-empty", color: "#28131f", ink: "#f7e5dc" },
 ];
