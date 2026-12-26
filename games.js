@@ -97,4 +97,5 @@ const BROWSER = [
   { id: "one-breath", title: "One Breath", url: "https://yksanjo1.itch.io/one-breath", color: "#5b2830", ink: "#fff0dc" },
   { id: "eye-to-eye", title: "Eye to Eye", url: "https://yksanjo1.itch.io/eye-to-eye", color: "#251a36", ink: "#fff0d2" },
   { id: "until-empty", title: "Until Empty", url: "https://yksanjo1.itch.io/until-empty", color: "#28131f", ink: "#f7e5dc" },
+  { id: "datacenter-takeover", title: "Datacenter Takeover", url: "https://yksanjo1.itch.io/datacenter-takeover", color: "#15132f", ink: "#fff2df" },
 ];
