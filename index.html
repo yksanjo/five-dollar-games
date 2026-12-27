@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Five dollar games</title>
 <meta name="viewport" content="width=device-width">
-<meta name="description" content="Small, original games. Twenty-nine play free in your browser, and one payment of $5 unlocks the six downloads.">
-<meta property="og:title" content="Five dollar games"><meta property="og:description" content="Free games to play now. $5 unlocks everything.">
+<meta name="description" content="Original games you can play in your browser.">
+<meta property="og:title" content="Browser games to play now"><meta property="og:description" content="A shelf of original games you can play in your browser.">
 <meta property="og:image" content="https://yksanjo.github.io/five-dollar-games/shots/share.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
@@ -81,44 +81,11 @@ footer{background:var(--ink);color:#f6ead0;padding-block:30px}footer .in{display
 @media(max-width:860px){.play .shelf{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:64px}.play .shelf .box{--w:min(36vw,200px)}.play .shelf a:nth-child(n){border-bottom:0;padding-top:0}.play .shelf .tag{bottom:-42px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style></head><body>
-<nav class="band"><div class="in"><a href="#top">Five dollar games</a><a href="#play">Games</a><a href="#tow-row">Free ones</a><a href="#questions">Questions</a><a href="#unlock">Unlock all, $5</a></div></nav>
-<header id="top"><div class="band"><div class="in"><div class="top"><h1>Free games to play.<br>$5 unlocks everything.</h1><p>Small, original games: twenty-nine to play free in your browser, and six for your computer, with a deli, zombies, a zoo, a small plane, tugboats and a delivery drone.</p></div>
-<div class="shelf" id="shelf"></div></div></div><div class="plank"></div></header>
-<main><section class="play band" id="play"><div class="in"><h2 class="h">Free, in your browser</h2><p>Pick a box. Each one plays on itch.io, with nothing to download.</p><div class="shelf" id="browser"></div></div></section><div class="plank"></div>
-<div id="games"></div>
-<section class="offer band" id="unlock"><div class="in"><div><h2 class="h">$5 unlocks everything</h2><p>Pay once and all six downloads are yours. No subscription and nothing to buy inside.</p><div id="unlockbtn"></div></div><div class="list" id="list"></div></div></section>
-<section class="ask band" id="questions"><div class="in"><h2 class="h">Good to know</h2><div class="qs">
-<p><b>What do I get?</b>The twenty-eight browser picks play free on itch.io, and a few of them hold more than one game. The six others are downloads for your computer, not physical boxes. The downloads need no account, and no internet once you have them.</p>
-<p><b>Which computers do they run on?</b>The browser games run in your web browser. For the downloads, Lucky 9 Deli and Hold Hallow Street run on Windows and Mac. Nettlewick, Long Final, Tow Row and Small Mercies need a Mac with Apple Silicon (M1 or later).</p>
-<p><b>Why does my computer warn me?</b>The downloaded games aren't registered with Apple or Microsoft. On a Mac, open the game once, then allow it in System Settings, under Privacy &amp; Security. On Windows, click More info, then Run anyway.</p>
-<p><b>How were they made?</b>The code and art in all of them were made with the help of generative AI, and so were the sound and words in the six downloads and the sound in some of the browser games. The downloads were built in Blender and Rust.</p></div></div></section></main>
-<footer class="band"><div class="in"><span>Five dollar games</span><span>Payments and downloads are handled by itch.io.</span></div></footer>
+<nav class="band"><div class="in"><a href="#top">Five dollar games</a><a href="#play">Play games</a></div></nav>
+<header id="top"><div class="band"><div class="in"><div class="top"><h1>Browser games to play now</h1><p>Pick a game and play it on itch.io. Nothing to download.</p></div></div></div><div class="plank"></div></header>
+<main><section class="play band" id="play"><div class="in"><h2 class="h">Free, in your browser</h2><p>Each box opens a game on itch.io.</p><div class="shelf" id="browser"></div></div></section></main>
+<footer class="band"><div class="in"><span>Five dollar games</span><span>Games to play in your browser on itch.io.</span></div></footer>
 <script src="games.js"></script><script>
-{
-const $=id=>document.getElementById(id), face=(g,s)=>`background-image:url(boxes/${g.id}-${s}.jpg)`, cost=g=>g.free?'Free':PRICE;
-// The spine art is on the left of the front, as on a real box.
-const box=(g,back)=>`<div class="box"><i class="f" style="${face(g,'front')}"></i>${back?`<i class="b" style="${face(g,'back')}"></i>`:''}<i class="l" style="${face(g,'spine')}"></i>${['r','t','u'].map(c=>`<i class="${c}" style="background:${g.spine}"></i>`).join('')}</div>`;
-const unlock=UNLOCK?`<a class="go" href="${UNLOCK}/purchase">Unlock everything</a>`:`<span class="go">Not on sale yet</span>`;
-const button=g=>g.free?(g.get?`<a class="go" href="${g.get}">Get it free</a>`:`<span class="go">Coming soon</span>`):unlock;
-$('shelf').innerHTML=GAMES.map(g=>`<a href="#${g.id}" aria-label="${g.title}, ${cost(g)}">${box(g)}<span class="tag">${cost(g)}</span></a>`).join('');
-$('games').innerHTML=GAMES.map(g=>`<section class="game band" id="${g.id}" style="--c:${g.back}"><img class="pic" src="shots/${g.id}-1.jpg" alt="${g.scenes[0]}"><div class="veil"></div><div class="in">
-<div class="say"><h2 style="font-family:'${g.font}'">${g.title}</h2><p class="lead" style="color:${g.accent}">${g.tag}</p><p class="text">${g.text}</p><ul>${g.points.map(p=>`<li>${p}</li>`).join('')}</ul>
-<div class="buy"><span class="price">${cost(g)}</span>${button(g)}</div><p class="small">${g.free?'Yours to keep.':`${PRICE} once for all six downloads.`} ${g.players}. ${g.runs}.${g.warn?`<br>Contains: ${g.warn[0].toLowerCase()+g.warn.slice(1)}`:''}</p></div>
-<div class="show"><div class="thumbs">${g.scenes.map((t,n)=>`<button aria-pressed="${!n}" data-n="${n+1}" aria-label="Show picture: ${t}"><img src="shots/${g.id}-${n+1}-small.jpg" alt=""></button>`).join('')}</div>
-<button class="turn" aria-label="Turn the ${g.title} box over">${box(g,true)}<b>Turn it over</b></button></div></div></section>`).join('');
-$('browser').innerHTML=BROWSER.map(g=>`<a href="${g.url}" aria-label="Play ${g.title} on itch.io"><div class="box"><i class="f" style="background-color:${g.color};background-image:url(boxes/${g.id}-art.jpg);color:${g.ink}"><strong>${g.title}</strong></i><i class="l" style="background:${g.color}"></i>${['r','t','u'].map(c=>`<i class="${c}" style="background:${g.color}"></i>`).join('')}</div><span class="tag">Play</span></a>`).join('');
-$('unlockbtn').innerHTML=unlock;
-$('list').innerHTML=GAMES.map(g=>`<a href="#${g.id}"><img src="boxes/${g.id}-front.jpg" alt=""><h3 style="font-family:'${g.font}'">${g.title}</h3><span>${g.runs}</span><em>${g.free?'Also free':'Included'}</em></a>`).join('');
-for(const s of document.querySelectorAll('.game')){
-  const pic=s.querySelector('.pic'),all=[...s.querySelectorAll('.thumbs button')],g=GAMES.find(g=>g.id===s.id);
-  all.forEach((b,n)=>b.onclick=()=>{pic.src=`shots/${g.id}-${n+1}.jpg`;pic.alt=g.scenes[n];all.forEach(o=>o.setAttribute('aria-pressed',o===b));if(pic.getBoundingClientRect().bottom<120)s.scrollIntoView()});
-  const t=s.querySelector('.turn'),b=t.querySelector('.box');let y=26,x=0,from=null,moved=false;
-  const set=()=>{b.style.setProperty('--y',y+'deg');b.style.setProperty('--x',x+'deg');t.lastElementChild.textContent=Math.cos(y*Math.PI/180)<0?'See the front':'Turn it over'};
-  t.onpointerdown=e=>{from=[e.clientX,e.clientY,y,x];moved=false;t.setPointerCapture(e.pointerId)};
-  t.onpointermove=e=>{if(!from)return;const dx=e.clientX-from[0],dy=e.clientY-from[1];if(Math.abs(dx)+Math.abs(dy)>5){moved=true;t.classList.add('drag')}if(moved){y=from[2]+dx*.55;x=Math.max(-25,Math.min(25,from[3]-dy*.25));set()}};
-  t.onpointerup=t.onpointercancel=()=>{from=null;t.classList.remove('drag')};
-  t.onclick=()=>{if(moved){moved=false;return}y=Math.cos(y*Math.PI/180)<0?26:206;x=0;set()};
-}
-if(location.hash.length>1)$(location.hash.slice(1))?.scrollIntoView();
-}
+const boxShelf = document.getElementById('browser');
+boxShelf.innerHTML = BROWSER.map(g => '<a href="' + g.url + '" aria-label="Play ' + g.title + ' on itch.io"><div class="box"><i class="f" style="background-color:' + g.color + ';background-image:url(boxes/' + g.id + '-art.jpg);color:' + g.ink + '"><strong>' + g.title + '</strong></i><i class="l" style="background:' + g.color + '"></i>' + ['r','t','u'].map(c => '<i class="' + c + '" style="background:' + g.color + '"></i>').join('') + '</div><span class="tag">Play</span></a>').join('');
 </script></body></html>
