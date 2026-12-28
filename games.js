@@ -1,5 +1,6 @@
 // Browser-playable games and their itch.io pages.
 const BROWSER = [
+{ id: "night-apex-3", title: "Night Apex III", url: "night-apex-3/", color: "#18263f", ink: "#dff6ff" },
 { id: "drop-day", title: "Drop Day", url: "drop-day.html", color: "#3a1220", ink: "#ffdbe8" },
 { id: "long-final", title: "Long Final", url: "long-final/", color: "#1f3a5f", ink: "#fff3df" },
 { id: "frostline", title: "Frostline", url: "https://yksanjo1.itch.io/frostline", color: "#1d3346", ink: "#eaf4ff" },
@@ -24,5 +25,6 @@ const BROWSER = [
 { id: "until-empty", title: "Until Empty", url: "https://yksanjo1.itch.io/until-empty", color: "#28131f", ink: "#f7e5dc" },
 { id: "datacenter-takeover", title: "Datacenter Takeover", url: "https://yksanjo1.itch.io/datacenter-takeover", color: "#15132f", ink: "#fff2df" }
 ];
+
 
 
