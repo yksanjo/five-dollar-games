@@ -1,5 +1,6 @@
 // Browser-playable games and their itch.io pages.
 const BROWSER = [
+{ id: "long-final", title: "Long Final", url: "long-final/", color: "#1f3a5f", ink: "#fff3df" },
 { id: "frostline", title: "Frostline", url: "https://yksanjo1.itch.io/frostline", color: "#1d3346", ink: "#eaf4ff" },
 { id: "night-train-to-tokushima", title: "Night Train to Tokushima", url: "https://yksanjo1.itch.io/night-train-to-tokushima", color: "#3a1c14", ink: "#f4e9d6" },
 { id: "east-village-roof", title: "East Village Roof", url: "https://yksanjo1.itch.io/east-village-roof", color: "#3b2a55", ink: "#fff3e4" },
@@ -22,3 +23,4 @@ const BROWSER = [
 { id: "until-empty", title: "Until Empty", url: "https://yksanjo1.itch.io/until-empty", color: "#28131f", ink: "#f7e5dc" },
 { id: "datacenter-takeover", title: "Datacenter Takeover", url: "https://yksanjo1.itch.io/datacenter-takeover", color: "#15132f", ink: "#fff2df" }
 ];
+
