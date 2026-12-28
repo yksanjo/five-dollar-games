@@ -1,1 +1,14 @@
-soon
+<!doctype html><html lang="en"><head><meta charset="utf-8"><link rel="icon" href="data:,"><title>Night Apex III</title><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><link rel="stylesheet" href="style.css"></head><body>
+<div id="stage"><canvas id="gl"></canvas></div>
+<div id="rush"></div>
+<div id="hud" hidden>
+ <div id="top"><div><b id="place">4th</b><small id="lap"></small></div><div id="time">0.0</div><div id="btns"><button id="cam">View</button><button id="mute">♪</button></div></div>
+ <div id="speed"><b id="kmh">0</b><small>km/h</small><span id="combo"></span></div>
+ <button id="flip">FLIP</button>
+ <button id="auto">AUTOPILOT<small>off</small></button>
+ <div id="stick" hidden><i></i></div>
+ <div id="count"></div><div id="toast"></div>
+</div>
+<main id="title"><h1>Night<br>Apex III</h1><p>Storm rigs, ember gorge and night harbor.<br>Drag to steer. Thread the gold gate. Duck under the amber lamps.<br>Line up between the light tubes and you go knife edge.</p><button id="start" class="go" disabled>Charging…</button><small>One thumb: drag anywhere. Autopilot flies the line for you.<br>Keys: arrows or WASD, Space autopilot, F flip, C view.</small></main>
+<div id="sheet" hidden><div id="box"></div></div>
+<script type="module" src="main.js"></script></body></html>
