@@ -82,10 +82,11 @@ footer{background:var(--ink);color:#f6ead0;padding-block:30px}footer .in{display
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style></head><body>
 <nav class="band"><div class="in"><a href="#top">Five dollar games</a><a href="#play">Play games</a></div></nav>
-<header id="top"><div class="band"><div class="in"><div class="top"><h1>Browser games to play now</h1><p>Pick a game and play it on itch.io. Nothing to download.</p></div></div></div><div class="plank"></div></header>
-<main><section class="play band" id="play"><div class="in"><h2 class="h">Free, in your browser</h2><p>Each box opens a game on itch.io.</p><div class="shelf" id="browser"></div></div></section></main>
-<footer class="band"><div class="in"><span>Five dollar games</span><span>Games to play in your browser on itch.io.</span></div></footer>
+<header id="top"><div class="band"><div class="in"><div class="top"><h1>Browser games to play now</h1><p>Pick a game and play it in your browser. Nothing to download.</p></div></div></div><div class="plank"></div></header>
+<main><section class="play band" id="play"><div class="in"><h2 class="h">Free, in your browser</h2><p>Each box opens a game.</p><div class="shelf" id="browser"></div></div></section></main>
+<footer class="band"><div class="in"><span>Five dollar games</span><span>Games to play in your browser.</span></div></footer>
 <script src="games.js"></script><script>
 const boxShelf = document.getElementById('browser');
-boxShelf.innerHTML = BROWSER.map(g => '<a href="' + g.url + '" aria-label="Play ' + g.title + ' on itch.io"><div class="box"><i class="f" style="background-color:' + g.color + ';background-image:url(boxes/' + g.id + '-art.jpg);color:' + g.ink + '"><strong>' + g.title + '</strong></i><i class="l" style="background:' + g.color + '"></i>' + ['r','t','u'].map(c => '<i class="' + c + '" style="background:' + g.color + '"></i>').join('') + '</div><span class="tag">Play</span></a>').join('');
+boxShelf.innerHTML = BROWSER.map(g => '<a href="' + g.url + '" aria-label="Play ' + g.title + '"><div class="box"><i class="f" style="background-color:' + g.color + ';background-image:url(boxes/' + g.id + '-art.jpg);color:' + g.ink + '"><strong>' + g.title + '</strong></i><i class="l" style="background:' + g.color + '"></i>' + ['r','t','u'].map(c => '<i class="' + c + '" style="background:' + g.color + '"></i>').join('') + '</div><span class="tag">Play</span></a>').join('');
 </script></body></html>
+
