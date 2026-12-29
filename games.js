@@ -1,5 +1,6 @@
 // Browser-playable games and their itch.io pages.
 const BROWSER = [
+{ id: "midnight-ramen", title: "Midnight Ramen", url: "midnight-ramen.html", color: "#3a0f18", ink: "#ffe3c4" },
 { id: "label-tycoon", title: "Label Tycoon", url: "label-tycoon.html", color: "#2a0f4a", ink: "#ffd9f0" },
 { id: "night-apex-3", title: "Night Apex III", url: "night-apex-3/", color: "#18263f", ink: "#dff6ff" },
 { id: "drop-day", title: "Drop Day", url: "drop-day.html", color: "#3a1220", ink: "#ffdbe8" },
@@ -26,6 +27,7 @@ const BROWSER = [
 { id: "until-empty", title: "Until Empty", url: "https://yksanjo1.itch.io/until-empty", color: "#28131f", ink: "#f7e5dc" },
 { id: "datacenter-takeover", title: "Datacenter Takeover", url: "https://yksanjo1.itch.io/datacenter-takeover", color: "#15132f", ink: "#fff2df" }
 ];
+
 
 
 
